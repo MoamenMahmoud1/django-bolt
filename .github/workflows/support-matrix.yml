@@ -7,10 +7,6 @@ name: Support matrix
 # failing an unrelated pull request.
 
 on:
-  schedule:
-    # Mondays, 06:00 UTC. Django's EOL dates are published years ahead, so
-    # weekly is responsive enough to catch a transition within days.
-    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 # One run at a time: the "find an open issue, then create one" sequence is not
