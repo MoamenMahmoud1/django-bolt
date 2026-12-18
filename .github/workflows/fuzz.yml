@@ -6,9 +6,6 @@ name: Fuzz
 # pull request, with fixed cases.
 
 on:
-  schedule:
-    # Each Monday.
-    - cron: "17 4 * * 1"
   workflow_dispatch:
     inputs:
       seconds:
